@@ -1,0 +1,6 @@
+# The how-to guides live on the main site now. These keep old links and QR codes working.
+/howto/installing-google-password-manager/*  https://www.techmadesimple.help/how-tos/installing-google-password-manager/:splat  301
+/howto/installing-apple-passwords/*          https://www.techmadesimple.help/how-tos/installing-apple-passwords/:splat          301
+/howto/installing-google-password-manager    https://www.techmadesimple.help/how-tos/installing-google-password-manager/        301
+/howto/installing-apple-passwords            https://www.techmadesimple.help/how-tos/installing-apple-passwords/                301
+/howto/*                                     https://www.techmadesimple.help/how-tos/                                            301
